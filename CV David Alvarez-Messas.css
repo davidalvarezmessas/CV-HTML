@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f0f0;
+    color: #222;
+}
+
+.cv-container {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 8mm;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+header {
+    position: relative;
+    margin-bottom: 4mm;
+    padding-left: 50mm;
+    min-height: 45mm;
+    border-bottom: 2px solid #0b3a5b;
+    padding-bottom: 3mm;
+}
+
+.photo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 45mm;
+    height: 45mm;
+    object-fit: cover;
+    border: 3px solid #0b3a5b;
+    border-radius: 12px;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 45mm;
+    text-align: left;
+}
+
+h1 {
+    margin: 0;
+    font-size: 30px;
+    color: #0b3a5b;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 2mm 0 0 0;
+    font-size: 16px;
+    color: #555;
+}
+
+h2 {
+    font-size: 18px;
+    color: #0b3a5b;
+    border-bottom: 2px solid #0b3a5b;
+    padding-bottom: 2mm;
+    margin: 4mm 0 5mm 0;
+}
+
+.container {
+    display: flex;
+    gap: 12mm;
+}
+
+.left-pane {
+    flex: 1;
+    max-width: 80mm;
+    border-right: 3px solid #0b3a5b;
+    padding-right: 5mm;
+}
+
+.right-pane {
+    flex: 2;
+    overflow-wrap: break-word;
+}
+
+section {
+    margin-bottom: 5mm;
+}
+
+.experience {
+    margin-bottom: 5mm;
+}
+
+
+.title-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5mm;
+}
+
+.lieu {
+    font-weight: bold;
+    color: #0b3a5b;
+    flex: 1;
+    min-width: 0; 
+}
+
+.date {
+    font-style: italic;
+    color: #0b3a5b;
+    white-space: nowrap;
+}
+
+.nom {
+    margin: 2mm 0;
+    font-size: 16px;
+}
+
+.contenu {
+    margin: 2mm 0 2mm 5mm;
+    font-size: 15px;
+    color: #444;
+}
+
+ul {
+    list-style: none;
+    padding-left: 5mm;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 2mm;
+    font-size: 15px;
+}
+
+
+.left-pane p {
+    margin: 2mm 0 2mm 5mm;
+}
+
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .cv-container {
+        box-shadow: none;
+        margin: 0;
+    }
+}
